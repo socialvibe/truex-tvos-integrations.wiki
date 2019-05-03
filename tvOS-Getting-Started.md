@@ -4,36 +4,18 @@ The first step is to fetch the latest version of the TruexAdRenderer. The easies
 
 
 ### Adding the Renderer
+We use Cocoapod as the dependency manager for TruexAdRenderer. One should follow the [Adding TruexAdRenderer to Your Project][adding-tar] session to
+1. Add the necessary sources
+1. List `TruexAdRenderer` as dependency
 
-In your app's `Podfile`:
+An example of what a TruexAdRenderer enabled Podfile could look like: [Podfile for our reference app][reference-pod]
 
-1. Add a new source entry with the url: <https://github.com/socialvibe/cocoapod-specs.git>
-2. Also, you will need to add these 2 sources
-```
-source 'https://github.com/Innovid/cocoapods-spec.git'
-source 'https://github.com/YOU-i-Labs/YouiTVAdRenderer-CocoaPod.git'
-```
-3. Under your pod dependencies, add `pod 'TruexAdRenderer', '~> 3.7'`
+### Starting the Renderer
+Before you jump in and call the init function, you will need to 
+1. Implement at least those non-optional delegates listed in session [TruexAdRendererDelegate Methods -- Main Flow][delegates]
+1. Understand the [Product Flows][product-flows] 
+1. And call our [init] and [start] function
 
-
-#### Example app's Podfile
-
-```
-platform :tvos, '10.0'
-
-source 'https://github.com/CocoaPods/Specs.git'
-source 'https://github.com/socialvibe/cocoapod-specs.git'
-source 'https://github.com/Innovid/cocoapods-spec.git'
-source 'https://github.com/YOU-i-Labs/YouiTVAdRenderer-CocoaPod.git'
-
-target 'TruexGoogleReferenceApp' do
-    use_frameworks!
-    pod 'TruexAdRenderer', '~> 3.7'
-    pod 'IMA', :path => './IMA'
-end
-```
-
-* * *
 
 ## Next Steps
 
@@ -49,6 +31,9 @@ The [TruexAdRenderer documentation][docs] outlines how to use the TruexAdRendere
 [gam]: https://github.com/socialvibe/truex-tvos-google-ad-manager-reference-app
 [docs]: https://github.com/socialvibe/truex-tvos-integrations/blob/develop/DOCS.md
 
-
-
-
+[adding-tar]: https://github.com/socialvibe/truex-tvos-integrations/blob/develop/DOCS.md#adding-truexadrenderer-to-your-project
+[reference-pod]: https://github.com/socialvibe/truex-tvos-google-ad-manager-reference-app/blob/master/Podfile
+[delegates]: https://github.com/socialvibe/truex-tvos-integrations/blob/develop/DOCS.md#truexadrendererdelegate-methods----main-flow
+[product-flows]: https://github.com/socialvibe/truex-tvos-integrations/blob/develop/DOCS.md#product-flows
+[init]: https://github.com/socialvibe/truex-tvos-integrations/blob/develop/DOCS.md#initwithurl
+[start]: https://github.com/socialvibe/truex-tvos-integrations/blob/develop/DOCS.md#start
