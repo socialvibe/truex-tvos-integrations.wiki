@@ -1,4 +1,4 @@
-## Getting Started - tvOS
+## Getting Started
 
 The first step is to fetch the latest version of the TruexAdRenderer. The easiest way to add the TruexAdRenderer is via Cocoapod. The renderer will be maintained and distributed on Github.
 
